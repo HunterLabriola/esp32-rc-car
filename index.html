@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESP32 RC Car</title>
+  <style>
+    :root {
+      --ink: #1d2433;
+      --muted: #5c6778;
+      --card: #ffffff;
+      --accent: #c45c26;
+      --accent-soft: #f8e6db;
+      --line: #e4d8cf;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      text-align: center;
+      background: linear-gradient(165deg, #2b3344 0%, #4a5568 42%, #f3ebe4 100%);
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1d2433;
+      color: #fff;
+      padding: 1.1rem 1.5rem;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 3rem auto;
+      padding: 0 1.25rem 3rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 2.1rem 1.8rem;
+      box-shadow: 0 16px 40px rgba(29, 36, 51, 0.12);
+    }
+
+    h1, h2, p { text-align: center; }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      line-height: 1.2;
+    }
+
+    .blurb {
+      margin: 0 auto 1.5rem;
+      max-width: 38rem;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 1.8rem 0 0.8rem;
+      font-size: 1.15rem;
+    }
+
+    .slots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .slot {
+      min-height: 120px;
+      border: 1px dashed var(--accent);
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.8rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p>ESP32 RC car</p>
+  </header>
+  <main>
+    <section class="card">
+      <h1>ESP32-powered RC car</h1>
+      <p class="blurb">This project starts with a gutted toy car. Standard DC motors in the rear drive the car through motor controllers. An ESP32 is the brain, and a front servo handles steering. Everything is controlled from a phone over Wi-Fi.</p>
+
+      <h2>Photo placeholders</h2>
+      <div class="slots">
+        <div class="slot" role="img" aria-label="Photo of the ESP32 microcontroller">ESP32</div>
+        <div class="slot" role="img" aria-label="Photo of the motor controllers">Motor controllers</div>
+        <div class="slot" role="img" aria-label="Photo of the rear DC motors">DC motors</div>
+        <div class="slot" role="img" aria-label="Photo of the front steering servo">Steering servo</div>
+      </div>
+
+      <!-- Fill these in later with real photos. Do not replace the placeholders until the images exist.
+      <img src="esp32.jpg" alt="Photo of the ESP32 microcontroller">
+      <img src="motor-controllers.jpg" alt="Photo of the motor controllers">
+      <img src="dc-motors.jpg" alt="Photo of the rear DC motors">
+      <img src="steering-servo.jpg" alt="Photo of the front steering servo">
+      -->
+    </section>
+  </main>
+</body>
+</html>
